@@ -33,7 +33,7 @@ Tanner Smith
 	PHONE: 803 586 9124  
 
 MEETING TIMES:
-	Group -Thursdays at 6:00 PM
+	Group -Thursdays at 6:00 PM  
 	Dr. Vidal – Monday at 8:30AM??
 
 ROLES:  
