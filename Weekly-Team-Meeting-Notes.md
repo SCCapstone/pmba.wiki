@@ -32,7 +32,7 @@ Tanner Smith
 	GITHUB: smitht57  
 	PHONE: 803 586 9124  
 
-MEETING TIMES:
+MEETING TIMES:  
 	Group -Thursdays at 6:00 PM  
 	Dr. Vidal – Monday at 8:30AM??
 
