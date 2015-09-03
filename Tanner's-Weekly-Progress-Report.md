@@ -1,0 +1,3 @@
+** WEEK 1 (8/31 - 9/4) **
+
+This week we simply met with group members and assigned roles to each member. Most importantly we contacted our client in order to set up a meeting time to discuss the project proposal. I discussed possible platforms to be used for the project but it wasn't anything concrete because we don't even really know exactly what the client wants in terms of web-app versus Android versus iOS. 
