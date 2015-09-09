@@ -1,5 +1,6 @@
 
 ### Week 2: 09/07/15 - 09/11/15
+* Conducted meeting with client.
 
 ***
 
