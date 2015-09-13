@@ -1,4 +1,4 @@
-![](https://github.com/SCCapstone/pmba/issues/1)
+![Greg Flores](https://cloud.githubusercontent.com/assets/11774848/9838885/ce23b522-5a36-11e5-8367-64a65650f14c.jpg)  
 NAME: Greg Flores  
 AGE: 33  
 AVG. INCOME: $79,997  
