@@ -1,3 +1,5 @@
+### Week 3: 09/14/15 - 09/18/15
+* Created Persona "Greg Flores"
 
 ### Week 2: 09/07/15 - 09/11/15
 * Conducted meeting with client.
