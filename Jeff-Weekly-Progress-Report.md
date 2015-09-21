@@ -1,6 +1,6 @@
 ### Week 4: 09/21/15 - 09/25/15
  * Team meeting with Dr. Vidal
- * Installed Angular/Meteor 
+ * Installed Angular-Meteor 
 
 ### Week 3: 09/14/15 - 09/18/15
 * Created Persona "Greg Flores"
