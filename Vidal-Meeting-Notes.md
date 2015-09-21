@@ -12,6 +12,10 @@ https://www.meteor.com/tutorials/blaze/creating-an-app
 
 http://angular-meteor.com/tutorialIntro
 
+Use twitter Bootstrap.
+
 For next meeting:
 
-* 
+* Install meteor/express, do tutorial, get hello-world working on your laptop.
+* Learn JavaScript: Prototype Inheritance, everything is an object, function-level scope. "Javascript the good parts".
+* Rough Design Milestone
