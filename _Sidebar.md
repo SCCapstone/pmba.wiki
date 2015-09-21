@@ -1,6 +1,6 @@
 ### Design
 
-* persona 1
+* [persona 1](url)
 * persona 2
 
 
@@ -8,3 +8,5 @@
 
 * personal log
 * personal log
+
+Edit this to organize your wiki menu.
