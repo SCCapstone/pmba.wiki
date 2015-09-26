@@ -16,3 +16,11 @@ _______________________________________
 -Created Persona Rich Malkovich
 
 _______________________________________
+
+***Week 4: 09/21/15 - 09/25/15***
+
+-Researched Meteor<br>
+-Started getting familiar with JS<br>
+-Created mockups of login page and help page
+
+_______________________________________
