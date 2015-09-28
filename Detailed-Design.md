@@ -36,4 +36,5 @@
 
 ### Color Scheme
 * We will use the University of South Carolina's color scheme
-[http://sc.edu/toolbox/officialColors.php](USC Color Scheme)
+
+  http://sc.edu/toolbox/officialColors.php
