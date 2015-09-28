@@ -31,3 +31,9 @@
 * This page will be shown when the student clicks help from the menu
 * The student will be able to send messages to the administrators
 * Contact information for someone to call will also be displayed
+
+***
+
+### Color Scheme
+* We will use the University of South Carolina's color scheme
+[http://sc.edu/toolbox/officialColors.php](USC Color Scheme)
