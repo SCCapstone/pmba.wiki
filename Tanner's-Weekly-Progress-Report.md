@@ -1,3 +1,7 @@
+** WEEK 4 (9/21 - 9/25) **
+
+This week we worked on the detailed design of the web-app while also working on learning Meteor with Blaze and AngularJS. We used my rough design as a template for the needed pages in the detailed design. I added the 'Notifications' page for the admins to send email notifications to specific students. I also added the 'Stats' page for the admins to see the stats of the current enrolled students.
+
 ** WEEK 3 (9/14 - 9/18) **
 
 This week we designated personas to be completed and I had the responsibility of creating the Bethany persona. We also decided on using he MEAN stack framework and JavaScript language to help us with the web app side of things. 
