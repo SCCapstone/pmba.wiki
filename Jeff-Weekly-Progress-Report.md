@@ -1,3 +1,6 @@
+### Week 4: 09/28/15 - 10/02/15
+* 
+
 ### Week 4: 09/21/15 - 09/25/15
  * Team meeting with Dr. Vidal
  * Installed Angular-Meteor / Started Tutorial
