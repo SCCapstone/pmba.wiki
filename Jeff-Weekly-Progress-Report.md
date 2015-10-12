@@ -1,5 +1,11 @@
+### Week 7: 10/12/15 - 10/16/15
+
+### Week 6: 10/05/15 - 10/09/15
+* All meetings were cancelled and school was shut down the entire week due to the "1000 Year Flood" 
+
 ### Week 5: 09/28/15 - 10/02/15
-* 
+* Continued Angular-Meteor Tutorial
+* Conducted team meeting
 
 ### Week 4: 09/21/15 - 09/25/15
  * Team meeting with Dr. Vidal
