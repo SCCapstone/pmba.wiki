@@ -1,14 +1,37 @@
-Milestone 7: Functional Requirements
+# Milestone 7: Functional Requirements
 
-### Login Page
 ***
+### Login Page
+
 // Add Login Page
 
-### User
 ***
+### User
+
 // Add User Pages
 
-### Admin
 ***
-// Add Login Page
+### Admin Pages
+
+**Main Admin Page**
+
+![Main Admin page](https://cloud.githubusercontent.com/assets/11774848/10138712/c9f9794e-65cd-11e5-8340-be2650933274.png)
+
+* This is the main page for the administrator(s) that will be shown after they login
+* It shows a list of students and pending messages from students. The admin will be able to send messages to students as well from the message window.
+* It also displays the various forms and the percentage of how many students have completed that form
+* The page shows a list of all students, if the administrator clicks on a student a page with that student's information will be shown.
+* If the administrator clicks on the 'View Forms' button it will take them to the forms page. 
+
+
+
+**Admin Student Information Page**
+
+![Admin Page 2](https://cloud.githubusercontent.com/assets/11774848/10138715/cbf48d1a-65cd-11e5-83b7-4d60c621d36b.png)
+
+* This page is displayed when an administrator clicks on a student
+* It shows each form the student has completed or not completed
+* The admin will be able to add and remove forms for that specific student.
+* It also displays their profile information along with the student's picture
+* The administrator will also be allowed to send and view messages to and from that student
 
