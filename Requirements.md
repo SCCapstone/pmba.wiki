@@ -33,5 +33,5 @@
 * It shows each form the student has completed or not completed
 * The admin will be able to add and remove forms for that specific student.
 * It also displays their profile information along with the student's picture
-* The administrator will also be allowed to send and view messages to and from that student
+* The administrator will also be able to send and view messages to and from that student
 
