@@ -45,6 +45,13 @@
 * The admin will be able to check the progress of all the students as a whole and be displayed using
   graphs
 
+**Push Notifications Page**
+![](https://sc.mybalsamiq.com/mockups/3589258.png?key=4f6b927ad19941999c17b51903008659b3b4fe2d)
+
+* This page will allow an administrator to push notifications to students about any specific thing that he/she
+  thinks that student body should know. 
+* The admin can also send notifications to specific students as well as the entire group
+
 ***
 ### Help Page
 
