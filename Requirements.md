@@ -11,7 +11,15 @@
 ***
 ### User
 
-// Add User Pages
+**Main User Page**
+
+![](https://sc.mybalsamiq.com/mockups/3582807.png?key=e32770b6c761c9073111ddd6ec47cc9c16d8d05b)
+
+* This page is specific to each user and displays forms needed in the form of a checklist
+* Each form is also a link to its own information page so that the student can know about the form/where to get it
+  and what it looks like
+* Also there is a feature that will hide all completed tasks so the student can focus on the ones that are not 
+  completed
 
 ***
 ### Admin Pages
