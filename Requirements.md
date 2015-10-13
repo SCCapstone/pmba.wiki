@@ -3,7 +3,10 @@
 ***
 ### Login Page
 
-// Add Login Page
+![Login Page](https://cloud.githubusercontent.com/assets/11774848/10138707/c4488404-65cd-11e5-861e-e77ca47de78f.png)
+
+* This is where users will login with the username they are provided
+* The help button is for if the student forgot their password or username
 
 ***
 ### User
@@ -34,4 +37,13 @@
 * The admin will be able to add and remove forms for that specific student.
 * It also displays their profile information along with the student's picture
 * The administrator will also be able to send and view messages to and from that student
+
+
+**Help Page**
+
+![Help Page](https://cloud.githubusercontent.com/assets/11774848/10138721/cd63641e-65cd-11e5-8912-a0d93d0a7296.png)
+
+* This page will be shown when the student clicks help from the menu
+* The student will be able to send messages to the administrators
+* Contact information for someone to call will also be displayed
 
