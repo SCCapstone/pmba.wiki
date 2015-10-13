@@ -21,6 +21,14 @@
 * Also there is a feature that will hide all completed tasks so the student can focus on the ones that are not 
   completed
 
+**Form Information Page**
+
+![](https://sc.mybalsamiq.com/mockups/3582836.png?key=18e8bca61a14d29c616126eafd49b9b70186d083)
+
+* The purpose of this form is to give the student key information regarding the form to be completed
+* There will feature a picture of the form and a brief description of the form
+* Also, the page will feature a link to the form's official source page.
+
 ***
 ### Admin Pages
 
