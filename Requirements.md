@@ -38,6 +38,8 @@
 * It also displays their profile information along with the student's picture
 * The administrator will also be able to send and view messages to and from that student
 
+** Admin Statistics Page **
+![Admin Stats Page](https://sc.mybalsamiq.com/mockups/3589257.png?key=9a29480b78752d5533ad5e4b3c482d1ca334ed85)
 
 ***
 ### Help Page
