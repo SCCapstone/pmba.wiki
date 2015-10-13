@@ -39,7 +39,8 @@
 * The administrator will also be able to send and view messages to and from that student
 
 
-**Help Page**
+***
+### Help Page
 
 ![Help Page](https://cloud.githubusercontent.com/assets/11774848/10138721/cd63641e-65cd-11e5-8912-a0d93d0a7296.png)
 
