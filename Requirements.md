@@ -41,6 +41,10 @@
 **Admin Statistics Page**
 ![Statistics](https://sc.mybalsamiq.com/mockups/3589257.png?key=9a29480b78752d5533ad5e4b3c482d1ca334ed85)
 
+* This page will be shown when the administrator clicks on the menu button and then the statistics tab
+* The admin will be able to check the progress of all the students as a whole and be displayed using
+  graphs
+
 ***
 ### Help Page
 
