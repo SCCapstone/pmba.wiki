@@ -8,7 +8,7 @@
 
 **ADMIN PAGE 2**
 
-* `getStudentDetails: function(string Student);`
+* `getStudentDetails: function(student);`
 * `getStudentProgress: function(student, progress);`
 
 **MAIN USER PAGE**
