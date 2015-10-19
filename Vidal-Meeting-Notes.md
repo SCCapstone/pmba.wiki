@@ -1,3 +1,30 @@
+### Oct 19
+
+Design looks good.
+
+Q for client: What info do you need on each student?
+
+Will use meteor blaze.
+
+Maybe, everyone use webstorm?
+
+Google javascript graphing libraries: [d3](http://d3js.org/)
+
+For December demo:
+
+* Have deployed app: use [mup](https://github.com/arunoda/meteor-up), deploy to pmba.cse.sc.edu
+* Have accounts: prospective-student, admin,
+* Uses bootstrap 
+* Students fill out a form, admin views results
+* Send email.
+* Have a graph.
+
+For next meeting:
+
+* Source control milestone: everyone push/pull/commit from shared repo
+* Functional requirements: ordered list of features (ongoing, but started)
+* Architecture: db schema, url space. (ongoing, but started)
+
 ### Sep 21
 
 Met with client. Professional MBA program. Track admitted students as they do onboarding: check forms filled out.
