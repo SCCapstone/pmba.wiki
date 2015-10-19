@@ -1,4 +1,10 @@
+### Week 8: 10/19/15 - 10/23/15
+* Meeting with Dr. Vidal
+
 ### Week 7: 10/12/15 - 10/16/15
+* Conducted Team Meeting
+* Team decided to use Meteor/Blaze
+* Team worked on Milestone 8
 
 ### Week 6: 10/05/15 - 10/09/15
 * All meetings were cancelled and school was shut down the entire week due to the "1000 Year Flood" 
