@@ -1,3 +1,48 @@
+Week 8: 10/19/15 - 10/23/15
+
+
+Week 7: 10/12/15 - 10/16/15
+
+- conducted team meeting
+- decided to use Blaze instead of Angular-Metor due to some difficulties using Angular-Metor
+- installed Blaze and started tutorials
+- started work on next milestone
+
+
+
+Week 6: 10/05/15 - 10/09/15
+
+- flooding 
+- worked on learning JavaScript
+
+
+
+Week 5: 9/28/15 - 10/02/15
+
+- installed Angular-Metor and started tutorials
+- conducted team meeting
+
+
+
+Week 4: 9/21/15 - 9/25/15
+
+- Meeting with Dr. Vidal
+- looked into Angular-Metor, and Blaze
+- conducted team meeting
+- started work on detail design milestone
+
+
+
+Week 3: 9/14/15 - 9/18/15
+
+- decided to use Mean Stack framework
+- decided to use JavaScript for coding language.
+- started thinking of design ideas for our web app.
+- started looking at JavaScript code
+- conducted team meeting
+
+
+
 Week 2: 9/07/15 - 9/11/15
 
 - conducted second group meeting.
