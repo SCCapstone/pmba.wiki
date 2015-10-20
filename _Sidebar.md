@@ -1,12 +1,9 @@
-### Design
+### Weekly Logs
+***
+[Jeff Weekly Progress Report](https://github.com/SCCapstone/pmba/wiki/Jeff-Weekly-Progress-Report)
 
-* [persona 1](url)
-* persona 2
+[Kyle Weekly Progress Report](https://github.com/SCCapstone/pmba/wiki/Kyle-Weekly-Progress-Report)
 
+[Tanner's Weekly Progress Report](https://github.com/SCCapstone/pmba/wiki/Tanner's-Weekly-Progress-Report)
 
-### Logs
-
-* personal log
-* personal log
-
-Edit this to organize your wiki menu.
+[Trim Weekly Progress Report](https://github.com/SCCapstone/pmba/wiki/Trim-Weekly-Progress-Report)
