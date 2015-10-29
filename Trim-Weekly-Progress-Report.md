@@ -1,5 +1,8 @@
 Week 8: 10/19/15 - 10/23/15
 
+-meeting with vidal
+-started work on ideas for database schema
+-looked more into java script, Blaze, css, and html code.
 
 Week 7: 10/12/15 - 10/16/15
 
