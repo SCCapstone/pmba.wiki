@@ -1,6 +1,6 @@
 Week 8: 10/19/15 - 10/23/15
 
--meeting with vidal
+-meeting with Dr. Vidal
 -started work on ideas for database schema
 -looked more into java script, Blaze, css, and html code.
 
