@@ -1,5 +1,10 @@
+### Week 8: 10/26/15 - 10/30/15
+* Worked on layout of admin page (Learning Bootstrap)
+* Conducted Team meeting
+
 ### Week 8: 10/19/15 - 10/23/15
 * Meeting with Dr. Vidal
+* Created basic file structure for web app
 
 ### Week 7: 10/12/15 - 10/16/15
 * Conducted Team Meeting
