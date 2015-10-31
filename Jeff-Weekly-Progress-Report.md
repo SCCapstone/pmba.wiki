@@ -1,4 +1,4 @@
-### Week 8: 10/26/15 - 10/30/15
+### Week 9: 10/26/15 - 10/30/15
 * Worked on layout of admin page (Learning Bootstrap)
 * Conducted Team meeting
 
