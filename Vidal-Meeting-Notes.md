@@ -6,10 +6,12 @@ Source control milestone done. Functional requirements ordered (no number, just 
 
 Just started coding.
 
+You are running a bit behind conding-wise. I would like to see significant progress in coding for next meeting.
+
 
 For next meeting:
 
-* Demo: have accounts, and a form, and...
+* I want to see a working Demo: have accounts, and a form, and...
 * Architecture: db schema, url space. (ongoing, but started)
 
 
