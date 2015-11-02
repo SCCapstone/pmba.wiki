@@ -10,6 +10,7 @@ Just started coding.
 For next meeting:
 
 * Demo: have accounts, and a form, and...
+* Architecture: db schema, url space. (ongoing, but started)
 
 
 ### Oct 19
