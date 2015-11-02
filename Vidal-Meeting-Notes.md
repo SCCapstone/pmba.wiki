@@ -1,3 +1,17 @@
+### Nov 2
+
+Jeff and Tanner(?) did not attend.
+
+Source control milestone done. Functional requirements ordered (no number, just in order).
+
+Just started coding.
+
+
+For next meeting:
+
+* Demo: have accounts, and a form, and...
+
+
 ### Oct 19
 
 Design looks good.
