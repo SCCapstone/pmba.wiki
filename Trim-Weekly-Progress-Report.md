@@ -1,3 +1,10 @@
+week 9: 10/26/15 - 10/30/15
+
+- created a database schema
+- started trying to learn mongo
+- started trying to figure out how to go from schema to collection
+
+
 Week 8: 10/19/15 - 10/23/15
 
 - meeting with Dr. Vidal
