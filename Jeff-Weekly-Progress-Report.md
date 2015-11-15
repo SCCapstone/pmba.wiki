@@ -1,3 +1,12 @@
+### Week 11: 11/09/15 - 11/13/15
+* Conducted Two Team Meetings
+* Finished setting up server, with mupx
+* Learning Iron Router
+
+### Week 10: 11/02/15 - 11/06/15
+* Conducted Team Meeting
+* Worked on setting up server
+
 ### Week 9: 10/26/15 - 10/30/15
 * Worked on layout of admin page (Learning Bootstrap)
 * Conducted Team meeting
