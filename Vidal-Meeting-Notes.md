@@ -1,3 +1,12 @@
+### Nov 16
+
+Can create accounts, login, view a few pages.
+
+Read [docs](http://docs.meteor.com/#/full/quickstart). Re-organize code into client/server, eg. [the if() are not needed here](https://github.com/SCCapstone/pmba/blob/master/client/login/login.js)
+
+
+
+
 ### Nov 2
 
 Jeff and Tanner(?) did not attend.
