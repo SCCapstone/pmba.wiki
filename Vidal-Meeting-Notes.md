@@ -6,6 +6,8 @@ Read [docs](http://docs.meteor.com/#/full/quickstart). Re-organize code into cli
 
 Have first 3 items for demo done, need last 3.
 
+Will be checking website for final grade/demo.
+
 
 ### Nov 2
 
