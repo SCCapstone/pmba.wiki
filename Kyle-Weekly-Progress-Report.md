@@ -61,10 +61,10 @@ _______________________________________
 
 ***Week 11: 11/9/15 - 11/13/15***
 
--Created code to add student to the login/studentInfo collection with a default loginID and password
--Created login code to check if the user was using a temporary password, if so navigate to a change password page
--Created change password page to update password for the user, then navigate to the student home page
--Started the use of url hashing to pass the "logged in" student
+-Created code to add student to the login/studentInfo collection with a default loginID and password<br>
+-Created login code to check if the user was using a temporary password, if so navigate to a change password page<br>
+-Created change password page to update password for the user, then navigate to the student home page<br>
+-Started the use of url hashing to pass the "logged in" student<br>
 
 _______________________________________
 ***Week 11: 11/16/15 - 11/20/15***
