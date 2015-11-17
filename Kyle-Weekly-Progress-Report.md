@@ -55,16 +55,21 @@ _______________________________________
 _______________________________________
 ***Week 10: 11/2/15 - 11/6/15***
 
+-Created csv file for everyone to import into their local db so that everyone had the same collections
 
 _______________________________________
 
 ***Week 11: 11/9/15 - 11/13/15***
 
-
+-Created code to add student to the login/studentInfo collection with a default loginID and password
+-Created login code to check if the user was using a temporary password, if so navigate to a change password page
+-Created change password page to update password for the user, then navigate to the student home page
+-Started the use of url hashing to pass the "logged in" student
 
 _______________________________________
 ***Week 11: 11/16/15 - 11/20/15***
 
+-Changing code from url passing to sessionStorage to hold the logged in  user. URL passing looked too cluttered and felt weird.
 
 
 _______________________________________
