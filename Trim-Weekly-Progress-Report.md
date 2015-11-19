@@ -1,3 +1,10 @@
+Week 10: 11/02/15 - 11/06/15
+
+- worked on the student update information
+- worked on a away to dynamically display a collection
+- held weekly meeting, and met with Dr. vidal
+
+
 week 9: 10/26/15 - 10/30/15
 
 - created a database schema
