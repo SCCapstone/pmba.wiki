@@ -75,7 +75,8 @@ _______________________________________
 _______________________________________
 ***Week 11: 11/23/15 - 11/27/15***
 
-
+-Studied about Meteor login system<br>
+-Began to work on statistics page to get everything ready for a graph
 
 _______________________________________
 ***Week 11: 11/30/15 - 12/4/15***
