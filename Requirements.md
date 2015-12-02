@@ -1,6 +1,19 @@
 # Milestone 7: Functional Requirements
+***
+### Order of Implementation
+1. Create user collection
+2. Login Page
+3. User Page
+4. Create Form collection 
+5. Form Information page
+6. Admin Main Page
+7. Admin Student Info Page
+8. Admin Statistics Page
+9. Notifications
+10. Help Page
 
 ***
+
 ### Login Page
 
 ![Login Page](https://cloud.githubusercontent.com/assets/11774848/10138707/c4488404-65cd-11e5-861e-e77ca47de78f.png)
