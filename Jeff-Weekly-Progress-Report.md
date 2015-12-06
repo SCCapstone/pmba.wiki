@@ -1,3 +1,24 @@
+## Week 15: 12/07/15 - 12/11/15
+* Finals Week
+* Student Presentation, I have a final during this time but helped team prepare
+
+### Week 14: 11/30/15 - 12/04/15
+* Team meeting
+* Worked on getting graphs show percentage for forms completed
+* Server's were changed and I spent a considerable amount of time getting mupx to work again.
+The solution ended up being fairly easy.
+
+### Week 13: 11/23/15 - 11/27/15
+* Conducted Team Meeting
+* Implemented email functionality on web page
+
+### Week 12: 11/16/15 - 11/20/15
+* Conducted Team Meeting
+* Meeting with Dr. Vidal
+* Somehow WebStorm broke the github by adding a file from the .idea directory, it was my fault. Unsure now if I want to continue to use WebStorm.
+* Spent a lot of time working on the routing for our web app
+* Switched the login to use the meteor accounts package
+
 ### Week 11: 11/09/15 - 11/13/15
 * Conducted Two Team Meetings
 * Finished setting up server, with mupx
