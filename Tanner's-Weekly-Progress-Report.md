@@ -1,3 +1,35 @@
+**WEEK 14 (11/30 - 12/4)**
+
+The navbar was a success but a lot of repeated code is used and doesn't make for easy editing. Fixed issue of putting navbar in its own folder so the other pages can simply call it by its template name. In the weekly meeting we discussed the demo presentation and I am responsible for creating the powerpoint for the presentation.
+
+**WEEK 13 (11/23 - 11/27)**
+
+File structure has been rearranged and some pieces of code have been moved to the server folder. The navbar is under investigation and I'm in the process of implementing a prototype in the admin_Overall files.
+
+**WEEK 12 (11/16 - 11/20)**
+
+This week we had our final Dr. Vidal meeting and luckily we had most of the things he requested at the previous one done. He requested that we use a navbar instead of the current dropdown menu. Also we need to fix our file structure.
+
+**WEEK 11 (11/9 - 11/13)**
+
+We had two team meetings this week to prepare for a mini demo for Dr. Vidal. Set up the server using mupx while also learning Iron Router.
+
+**WEEK 10 (11/2 - 11/6)**
+
+Team met this week to discuss a few things regarding the server set up to prepare for the final Dr. Vidal meeting.
+
+**WEEK 9 (10/26 - 10/30)**
+
+Worked on the layout and structure of admin page whilst also learning to use Bootstrap. The team meeting went well also.
+
+**WEEK 8 (10/19 - 10/23)**
+
+Meeting with Dr. Vidal and we set up the basic file structure for the WebApp.
+
+**WEEK 7 (10/12 - 10/16)**
+
+We have decided to use Meteor/Blaze as our framework for the project. We also worked on Milestone 8.
+
 **WEEK 6 (10/5 - 10/9)**
 
 This week we did not meet due to catastrophic flooding in the Columbia and surrounding area.
