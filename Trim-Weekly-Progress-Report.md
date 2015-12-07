@@ -1,3 +1,32 @@
+Week 15: 12/07/15 - 12/11/15
+- Final week of Fall 2015
+- Last minute changes to the code to fix small issues before demo
+- entered data for demo presentation
+- started to look at slides and figure out what i was going to talk about in the demo  
+
+Week 14: 11/30/15 - 12/04/15
+- conducted team meeting
+- decided to restructure how we were storing the completed forms for students
+- worked on updating student page to work with new structure
+- updated variables being stored in session
+
+Week 13: 11/23/15 - 11/27/15
+- Thanksgiving break, no team meeting
+- started to use sessions to pass variables form page to page
+- got info page and admin student view page to dynamically display.
+- got the tracking of student completed forms to work
+
+Week 12: 11/16/15 - 11/20/15
+- worked on figuring out how to pass a variable from page to page
+- Meet with Dr. Vidal
+- continued working on tracking the done forms for each student
+- conducted weekly team meeting and worked on fixing my branch issue
+
+Week 11: 11/09/15 - 11/13/15
+- got collections to be displayed as a dynamic list
+- conducted weekly team meeting
+- started work on how to track each form completed by each student
+
 Week 10: 11/02/15 - 11/06/15
 
 - worked on the student update information
