@@ -6,7 +6,7 @@
 
 ### Week 14: 11/30/15 - 12/04/15
 * Team meeting
-* Worked on getting graphs show percentage for forms completed
+* Worked on getting graphs to adjust as students complete forms and also display percentages.
 * Server's were changed and I spent a considerable amount of time getting mupx to work again.
 The solution ended up being fairly easy.
 
