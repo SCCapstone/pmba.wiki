@@ -1,3 +1,17 @@
+Week 2: 1/18/16 - 1/22/16
+- Conducted team meeting.
+- Started work on new request from client.
+- Started looking into unit testing.
+- Set up meeting with and met with client.
+
+Week 1: 1/11/16 - 1/15/16
+- First week back, found out about new team member.
+- Set up meeting times with Dr. Vidal.
+- Contacted client.
+- conducted team meeting and met new team member.
+
+Part 1.
+
 Week 15: 12/07/15 - 12/11/15
 - Final week of Fall 2015
 - Last minute changes to the code to fix small issues before demo
@@ -9,7 +23,7 @@ Week 14: 11/30/15 - 12/04/15
 - decided to restructure how we were storing the completed forms for students
 - worked on updating student page to work with new structure
 - updated variables being stored in session
-
+/
 Week 13: 11/23/15 - 11/27/15
 - Thanksgiving break, no team meeting
 - started to use sessions to pass variables form page to page
