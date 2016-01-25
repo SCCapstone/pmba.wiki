@@ -12,6 +12,8 @@
 
 [Trim Weekly Progress Report](https://github.com/SCCapstone/pmba/wiki/Trim-Weekly-Progress-Report)
 
+[Nandita's Weekly Progress Report](https://github.com/SCCapstone/pmba/wiki/Nandita's-Weekly-Progress-Report)
+
 ## Design
 ***
 [Project Description](https://github.com/SCCapstone/pmba/wiki/Project-Description)
