@@ -81,14 +81,14 @@ _______________________________________
 _______________________________________
 ***Week 11: 11/30/15 - 12/4/15***
 
--Team Meeting
+-Team Meeting<br>
 -Various Bug Fixes
 
 _______________________________________
 
 ***Week 11: 12/07/15 - 12/11/15***
 
--Prepare for presentation
+-Prepare for presentation<br>
 -Presentation of the project up to this point
 
 _______________________________________
@@ -101,8 +101,8 @@ _______________________________________
 
 ***Week 11: 01/18/15 - 01/22/15***
 
--Tracking down bug that keeps popping up
--Research Unit Tests
+-Tracking down bug that keeps popping up<br>
+-Research Unit Tests<br>
 -Research flex-grids to present information like an Excel spreadsheet sort of.
 
 _______________________________________
