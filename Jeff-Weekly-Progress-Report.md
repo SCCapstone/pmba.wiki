@@ -1,3 +1,15 @@
+## Week 18: 01/25/16 - 01/29/16
+* Setup server with Digital Ocean to run app, because of connection issues with school server
+
+## Week 17: 01/18/16 - 01/22/16
+* Team Meeting
+* Researched testing frameworks for Meteor
+
+## Week 16: 01/11/16 - 01/15/16
+* Team Meeting
+* Met with new team member, Nandita and helped her get familiar with the project
+
+## End of Fall 2015 Semester
 ## Week 15: 12/07/15 - 12/11/15
 * Finals Week
 * Student Presentation, I have a final during this time but helped team prepare
