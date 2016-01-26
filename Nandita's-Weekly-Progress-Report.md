@@ -5,3 +5,7 @@
 * met with team
 
 **_# Week 2 (January 19-22):_**
+* team meeting
+* committed pages with dummy text for welcome page
+  in master branch
+* met Paul in DMSB
