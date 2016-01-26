@@ -81,6 +81,34 @@ _______________________________________
 _______________________________________
 ***Week 11: 11/30/15 - 12/4/15***
 
+-Team Meeting
+-Various Bug Fixes
 
+_______________________________________
+
+***Week 11: 12/07/15 - 12/11/15***
+
+-Prepare for presentation
+-Presentation of the project up to this point
+
+_______________________________________
+
+***Week 11: 01/11/15 - 01/15/15***
+
+-Group meeting to get a plan of action
+
+_______________________________________
+
+***Week 11: 01/18/15 - 01/22/15***
+
+-Tracking down bug that keeps popping up
+-Research Unit Tests
+-Research flex-grids to present information like an Excel spreadsheet sort of.
+
+_______________________________________
+
+***Week 11: 01/25/15 - 01/29/15***
+
+-bug track still in progress.
 
 _______________________________________
