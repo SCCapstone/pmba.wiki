@@ -1,3 +1,13 @@
+### Jan 27
+
+Have met with client.
+
+For next meeting:
+
+* Test added to repo
+* Add feature Issues and associate with Beta Milestone.
+
+
 ### Nov 16
 
 Can create accounts, login, view a few pages.
