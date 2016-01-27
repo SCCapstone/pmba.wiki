@@ -1,61 +1,47 @@
-***Week 1: 08/31/15 - 09/04/15***
-
--Attended Team Meeting<br>
--Installed GitHub
 
 _______________________________________
 
-***Week 2: 09/07/15 - 09/04/15***
+***Week 18: 01/25/15 - 01/29/15***
 
--Attended meeting with client<br>
-
-_______________________________________
-
-***Week 3: 09/14/15 - 09/18/15***
-
--Created Persona Rich Malkovich
+-bug track still in progress.
 
 _______________________________________
 
-***Week 4: 09/21/15 - 09/25/15***
+***Week 17: 01/18/15 - 01/22/15***
 
--Researched Meteor<br>
--Started getting familiar with JS<br>
--Created mockups of login page and help page
-
-_______________________________________
-***Week 5: 09/28/15 - 10/02/15***
-
--installed meteor with blaze and did their hello world app<br>
--became more familiar with javascript<br>
+-Tracking down bug that keeps popping up<br>
+-Research Unit Tests<br>
+-Research flex-grids to present information like an Excel spreadsheet sort of.
 
 _______________________________________
 
-***Week 6: 10/05/15 - 10/09/15***
+***Week 16: 01/11/15 - 01/15/15***
 
--school was cancelled, took the week off!<br>
-
-_______________________________________
-
-***Week 7: 10/12/15 - 10/16/15***
-
--Nothing
+-Group meeting to get a plan of action
 
 _______________________________________
-***Week 8: 10/19/15 - 10/23/15***
 
--Researched visual database tools for comfort
+***Week 15: 12/07/15 - 12/11/15***
 
-_______________________________________
-***Week 9: 10/26/15 - 10/30/15***
-
--Branched off of master in order to begin scripting
--Found a cool visual database tool for mongo
+-Prepare for presentation<br>
+-Presentation of the project up to this point
 
 _______________________________________
-***Week 10: 11/2/15 - 11/6/15***
+***Week 14: 11/30/15 - 12/4/15***
 
--Created csv file for everyone to import into their local db so that everyone had the same collections
+-Team Meeting<br>
+-Various Bug Fixes
+
+_______________________________________
+***Week 13: 11/23/15 - 11/27/15***
+
+-Studied about Meteor login system<br>
+-Began to work on statistics page to get everything ready for a graph
+
+_______________________________________
+***Week 12: 11/16/15 - 11/20/15***
+
+-Changing code from url passing to sessionStorage to hold the logged in  user. URL passing looked too cluttered and felt weird.
 
 _______________________________________
 
@@ -67,48 +53,66 @@ _______________________________________
 -Started the use of url hashing to pass the "logged in" student<br>
 
 _______________________________________
-***Week 11: 11/16/15 - 11/20/15***
+***Week 10: 11/2/15 - 11/6/15***
 
--Changing code from url passing to sessionStorage to hold the logged in  user. URL passing looked too cluttered and felt weird.
-
-
-_______________________________________
-***Week 11: 11/23/15 - 11/27/15***
-
--Studied about Meteor login system<br>
--Began to work on statistics page to get everything ready for a graph
+-Created csv file for everyone to import into their local db so that everyone had the same collections
 
 _______________________________________
-***Week 11: 11/30/15 - 12/4/15***
+***Week 9: 10/26/15 - 10/30/15***
 
--Team Meeting<br>
--Various Bug Fixes
+-Branched off of master in order to begin scripting
+-Found a cool visual database tool for mongo
+
+_______________________________________
+***Week 8: 10/19/15 - 10/23/15***
+
+-Researched visual database tools for comfort
 
 _______________________________________
 
-***Week 11: 12/07/15 - 12/11/15***
+***Week 7: 10/12/15 - 10/16/15***
 
--Prepare for presentation<br>
--Presentation of the project up to this point
-
-_______________________________________
-
-***Week 11: 01/11/15 - 01/15/15***
-
--Group meeting to get a plan of action
+-Nothing
 
 _______________________________________
 
-***Week 11: 01/18/15 - 01/22/15***
+***Week 6: 10/05/15 - 10/09/15***
 
--Tracking down bug that keeps popping up<br>
--Research Unit Tests<br>
--Research flex-grids to present information like an Excel spreadsheet sort of.
+-school was cancelled, took the week off!<br>
+_______________________________________
+
+***Week 5: 09/28/15 - 10/02/15***
+
+-installed meteor with blaze and did their hello world app<br>
+-became more familiar with javascript<br>
 
 _______________________________________
 
-***Week 11: 01/25/15 - 01/29/15***
+***Week 4: 09/21/15 - 09/25/15***
 
--bug track still in progress.
+-Researched Meteor<br>
+-Started getting familiar with JS<br>
+-Created mockups of login page and help page
+_______________________________________
+
+***Week 3: 09/14/15 - 09/18/15***
+
+-Created Persona Rich Malkovich
 
 _______________________________________
+
+***Week 2: 09/07/15 - 09/04/15***
+
+-Attended meeting with client<br>
+
+_______________________________________
+
+***Week 1: 08/31/15 - 09/04/15***
+
+-Attended Team Meeting<br>
+-Installed GitHub
+
+
+
+
+
