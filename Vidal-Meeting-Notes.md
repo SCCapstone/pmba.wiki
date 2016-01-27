@@ -5,7 +5,7 @@ Have met with client.
 For next meeting:
 
 * Test added to repo
-* Add feature Issues and associate with Beta Milestone.
+* Add feature Issues and associate with Beta Milestone. We will discuss on next meeting.
 * Demo
 
 ### Nov 16
