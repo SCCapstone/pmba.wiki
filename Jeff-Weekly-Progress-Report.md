@@ -8,6 +8,7 @@
 
 ## Week 16: 01/11/16 - 01/15/16
 * Team Meeting
+* Added email verification for when a new user is created
 * Met with new team member, Nandita and helped her get familiar with the project
 
 ## End of Fall 2015 Semester
