@@ -1,5 +1,6 @@
 ## Week 18: 01/25/16 - 01/29/16
 * Setup server with Digital Ocean to run app, because of connection issues with school server
+* Researched testing frameworks for Meteor
 
 ## Week 17: 01/18/16 - 01/22/16
 * Team Meeting
