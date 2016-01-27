@@ -6,7 +6,7 @@ For next meeting:
 
 * Test added to repo
 * Add feature Issues and associate with Beta Milestone.
-
+* Demo
 
 ### Nov 16
 
