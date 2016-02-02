@@ -15,7 +15,6 @@
 [Nandita's Weekly Progress Report](https://github.com/SCCapstone/pmba/wiki/Nandita's-Weekly-Progress-Report)
 
 ## Testing
-*** 
 [Testing](https://github.com/SCCapstone/pmba/wiki/Testing)
 
 ## Design
