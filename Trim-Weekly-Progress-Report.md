@@ -1,3 +1,7 @@
+Week 3: 1/25/16 - 1/29/16
+- Met with Dr. Vidal
+- worked on adding remove account feature.
+
 Week 2: 1/18/16 - 1/22/16
 - Conducted team meeting.
 - Started work on new request from client.
