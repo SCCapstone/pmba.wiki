@@ -1,16 +1,16 @@
-## Week 19: 02/01/16 - 02/05/16
+### Week 19: 02/01/16 - 02/05/16
 * Team Meeting
 * Trying to implement testing in meteor. There seems to be no clear way to test functions that access collections
 
-## Week 18: 01/25/16 - 01/29/16
+### Week 18: 01/25/16 - 01/29/16
 * Setup server with Digital Ocean to run app, because of connection issues with school server
 * Researched testing frameworks for Meteor
 
-## Week 17: 01/18/16 - 01/22/16
+### Week 17: 01/18/16 - 01/22/16
 * Team Meeting
 * Researched testing frameworks for Meteor
 
-## Week 16: 01/11/16 - 01/15/16
+### Week 16: 01/11/16 - 01/15/16
 * Team Meeting
 * Added email verification for when a new user is created
 * Met with new team member, Nandita and helped her get familiar with the project
