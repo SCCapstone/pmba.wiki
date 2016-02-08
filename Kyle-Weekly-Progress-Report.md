@@ -1,4 +1,15 @@
 
+***Week 20: 02/08/15 - 02/12/15***
+
+-changed from reactive grid to TabularTables because i couldn't get reactive grid to work.
+- got a table with all form names, due dates, and description working. 
+
+_______________________________________
+
+***Week 19: 02/01/15 - 02/05/15***
+
+-creating a grid using reactive grid package.
+
 _______________________________________
 
 ***Week 18: 01/25/15 - 01/29/15***
