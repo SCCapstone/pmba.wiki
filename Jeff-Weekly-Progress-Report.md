@@ -1,3 +1,7 @@
+### Week 20: 02/08/16 - 02/12/16
+* Working on unit tests with tiny test. The meteor 1.2 update broke some features in tiny test.
+* Received access to ENGR VPN and was able to deploy code to server
+
 ### Week 19: 02/01/16 - 02/05/16
 * Team Meeting
 * Trying to implement testing in meteor. There seems to be no clear way to test functions that access collections
