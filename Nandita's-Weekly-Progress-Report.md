@@ -1,4 +1,14 @@
+**_# Week 5 (February 8-12):_**
+* 
+
+
+**_# Week 4 (February 1-5):_**
+* team meeting
+* added new date field on addStudent and addItem pages
+* added email field on addStudent page
+
 **_# Week 3 (January 25-29):_**
+* meeting with Vidal
 * merged pull request for updating student pages
   with a new date field.
 
