@@ -1,5 +1,6 @@
 **_# Week 5 (February 8-12):_**
-* 
+* adjusted field alignments
+* modified navigation bar settings
 
 
 **_# Week 4 (February 1-5):_**
