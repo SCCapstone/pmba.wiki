@@ -1,3 +1,10 @@
+### Feb 10
+
+Zachary did not attend.
+
+Have a tiny test. Using chimp, have basic test in repo.
+
+
 ### Jan 27
 
 Have met with client.
