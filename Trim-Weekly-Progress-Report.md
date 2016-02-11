@@ -1,3 +1,8 @@
+Week 4: 2/1/16 - 2/5/16
+- Conducted team meeting.
+- worked on removing students, admins, and forms.
+- worked on identifying which account type was being removed.
+
 Week 3: 1/25/16 - 1/29/16
 - Met with Dr. Vidal
 - worked on adding remove account feature.
