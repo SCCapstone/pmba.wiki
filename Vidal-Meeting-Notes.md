@@ -1,6 +1,7 @@
 ### Feb 24
 
-Good progress.
+Good progress. User can view list of forms, but no links, hard to tell what one is supposed to do.
+Admin can view user's details, but cannot send emails, or mass emails.
 
 For next meeting:
 
