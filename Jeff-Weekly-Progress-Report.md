@@ -1,4 +1,9 @@
+### Week 22: 02/22/16 - 02/26/16
+* Midterms this week and last week, so I haven't done much
+
 ### Week 21: 02/15/16 - 02/19/16
+* Team Meeting
+* Looking into setting up mail server
 
 ### Week 20: 02/08/16 - 02/12/16
 * Working on unit tests with tiny test. The meteor 1.2 update broke some features in tiny test.
