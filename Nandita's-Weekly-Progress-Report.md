@@ -1,6 +1,16 @@
+**_# Week 7 (February 22-16):_**
+* 
+
+
+**_# Week 6 (February 15-19):_**
+* team meeting
+* modified all nav bar settings
+
+
 **_# Week 5 (February 8-12):_**
 * adjusted field alignments
-* modified navigation bar settings
+* modified admin navigation bar settings
+* meeting with Vidal
 
 
 **_# Week 4 (February 1-5):_**
