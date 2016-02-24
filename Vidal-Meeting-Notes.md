@@ -1,3 +1,11 @@
+### Feb 24
+
+Good progress.
+
+For next meeting:
+
+* Beta demo
+
 ### Feb 10
 
 Zachary did not attend.
