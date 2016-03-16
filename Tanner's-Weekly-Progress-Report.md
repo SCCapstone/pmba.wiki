@@ -1,3 +1,48 @@
+**Week 24 (03/14 - 03/18)**
+
+Had meeting with Dr. Vidal. We have minor things left to work on for the final release. Need to clean up site and make it pretty.
+
+**Week 24 (03/07 - 03/11)**
+
+Spring Break
+
+**Week 23 (02/29 - 03/04)**
+
+The server's virtual hard drive was full. No team meeting this week. The project appears to be ready enough for beta however.
+
+**Week 22 (02/22 - 02/26)**
+
+Meeting with Dr. Vidal and also midterms this week and last week. This has required me to have less time to work on the project this week.
+
+**Week 21 (02/15 - 02/19)**
+
+Looking into setting up mail server for notifications page and counting emails send by admin. This may be a redundant feature but we are looking into it.
+
+**Week 20 (02/08 - 02/12)**
+
+Working on unit tests with tiny test. Received access to ENGR VPN and was able to deploy code to server. Meeting with Dr. Vidal went well as usual
+
+**Week 19 (02/01 - 02/05)**
+
+Trying to implement testing in meteor. To test functions that access collections, it seems there is not an easy way.
+
+**Week 18 (01/25 - 01/29)**
+
+Setup server with Digital Ocean to run app, because of connection issues with school server. Researched testing frameworks for Meteor again
+
+**Week 17 (01/18 - 01/22)**
+
+Researched testing frameworks for Meteor during team meeting. Probably going to use tiny test for this purpose along with mocha.
+
+**Week 16 (01/11 - 01/15)**
+
+Team added email verification for when a new user is created. Met with new team member, Nandita and helped her get familiar with the project
+
+## End of Fall 2015 Semester
+**Week 15 (12/07 - 12/11)**
+
+Finals Week with student Presentation, the presentation went well despite having to use local host because of the issue with the local server.
+
 **WEEK 14 (11/30 - 12/4)**
 
 The navbar was a success but a lot of repeated code is used and doesn't make for easy editing. Fixed issue of putting navbar in its own folder so the other pages can simply call it by its template name. In the weekly meeting we discussed the demo presentation and I am responsible for creating the powerpoint for the presentation.
