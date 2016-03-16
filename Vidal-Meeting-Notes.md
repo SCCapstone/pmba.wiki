@@ -1,3 +1,7 @@
+### March 16
+
+* started work on search
+
 ### Feb 24
 
 Good progress. User can view list of forms, but no links, hard to tell what one is supposed to do.
