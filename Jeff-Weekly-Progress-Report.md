@@ -5,6 +5,7 @@
 
 ### Week 23: 02/29/16 - 03/04/16
 * The server's virtual hard drive was full for some reason, worked on resolving the issue
+* No team meeting because of the sickness going around
 
 ### Week 22: 02/22/16 - 02/26/16
 * Midterms this week and last week, so I haven't done much
