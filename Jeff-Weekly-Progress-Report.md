@@ -1,5 +1,14 @@
+### Week 24: 03/14/16 - 03/18/16
+
+### Week 24: 03/07/16 - 03/11/16
+* Spring Break
+
+### Week 23: 02/29/16 - 03/04/16
+* The server's virtual hard drive was full for some reason, worked on resolving the issue
+
 ### Week 22: 02/22/16 - 02/26/16
 * Midterms this week and last week, so I haven't done much
+* Meeting with Dr. Vidal
 
 ### Week 21: 02/15/16 - 02/19/16
 * Team Meeting
