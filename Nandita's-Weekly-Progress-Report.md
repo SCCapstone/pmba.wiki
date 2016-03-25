@@ -1,8 +1,17 @@
+**_# Week 11 (March 21-25):_**
+* clarified status page for student
+* fixed layout, header, and header text bug
+* removed duplication bug of updating personal
+information
+* clarified admin student form status page
+with directions and alerts
+
 **_# Week 10 (March 14-18):_**
 * added feature for admin to upload file
 or actual form on the add form page
-*
-
+* can autopopulate student information
+from admin side
+* fixed "send email to admin" bug
 
 **_# Week 9 (March 7-11):_**
 * Spring Break
