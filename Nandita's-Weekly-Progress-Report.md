@@ -1,4 +1,5 @@
 **_# Week 11 (March 21-25):_**
+* team meeting
 * clarified status page for student
 * fixed layout, header, and header text bug
 * removed duplication bug of updating personal
@@ -7,6 +8,7 @@ information
 with directions and alerts
 
 **_# Week 10 (March 14-18):_**
+* Vidal meeting
 * added feature for admin to upload file
 or actual form on the add form page
 * can autopopulate student information
