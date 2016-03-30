@@ -1,8 +1,13 @@
 ### Week 27: 03/28/16 - 04/01/16
+* No meeting with Dr. Vidal this week
+* Redesigned the look of the checkbox interface
 
 ### Week 26: 03/21/16 - 03/25/16
+* Worked on resolving issues for RC1 Milestone
 
 ### Week 25: 03/14/16 - 03/18/16
+* Meeting with Dr. Vidal
+* Implemented search bar
 
 ### Week 24: 03/07/16 - 03/11/16
 * Spring Break
