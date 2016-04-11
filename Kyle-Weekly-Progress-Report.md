@@ -1,4 +1,40 @@
 
+***Week 28: 04/04/16 - 04/08/16***
+
+-Gave up on the tabbed interface, passed the task along
+-Polished all code relating to formsTable
+-Began looking at routeGen's webapp
+
+_______________________________________
+
+***Week 27: 03/28/16 - 04/01/16***
+
+-Deleting a student will remove them from the formsTable database
+-Deleting a form will remove that forms column from the formsTable database
+-Checking and unchecking a form on both user and admin side will reflect those changes in the formsTable database.
+
+_______________________________________
+
+***Week 26: 03/21/16 - 03/25/16***
+
+-Working on getting tabs highlighted when you're on that page
+-Got table set up and displaying information
+-TODO: delete, toggle changes the information that the formstable displays
+
+_______________________________________
+
+***Week 25: 03/14/16 - 03/18/16***
+
+-Researched for a better package to implement the table we want
+-Got a table up and working successfully
+
+_______________________________________
+
+***Week 24: 03/07/16 - 03/11/16***
+
+-Worked on formstable, still has some bugs.
+
+_______________________________________
 ***Week 23: 02/29/16 - 03/04/16***
 
 -nothing
