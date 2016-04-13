@@ -1,5 +1,8 @@
 ### Week 29: 04/11/16 - 04/15/16
 * Working on testing with chimp
+* Completed testing of Meteor v1.3 and pushed update
+* Looking into the the new meteor testing suite provided from the 1.3 update
+* Created two bug issues for RouteGen
 
 ***
 
