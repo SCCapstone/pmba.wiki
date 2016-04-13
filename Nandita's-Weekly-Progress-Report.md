@@ -1,3 +1,11 @@
+**_# Week 13 (April 4-8):_**
+* formatted dates for admin and student side
+
+**_# Week 12 (March 28-April 1):_**
+* fixed header to better formatting and make collapsible
+* added more fields for updateAdminInfo
+
+
 **_# Week 11 (March 21-25):_**
 * team meeting
 * clarified status page for student
