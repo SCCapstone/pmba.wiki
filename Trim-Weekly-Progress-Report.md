@@ -1,3 +1,39 @@
+Week 13: 4/4/16 - 4/8/16
+- conducted team meeting
+- started looking into displaying students how have not checked the form
+- started looking into adding check boxes in form table.
+
+Week 12: 3/28/16 - 4/1/16
+- No meeting with Dr. Vidal
+- finished with time stamp
+
+Week 11: 3/21/16 3/25/16
+- conducted team meeting
+- fixed local issues and started working on time stamp for forms
+
+Week 10: 3/14/16 - 3/18/16
+- Meeting with Dr. Vidal
+- computer had to be rest do to issues and working on reinstalling project
+
+Week 9: 3/7/16 - 3/11/16
+- spring break
+
+Week 8: 2/29/16 - 3/4/16
+- no team meeting
+- continued to work on fixing issues with my local
+
+Week 7: 2/22/16 - 2/26/16
+- Meeting with Dr. Vidal
+- midterms and computer issues
+- working on fixing local branch
+
+Week 6: 2/15/16 - 2/19/16
+- conducted team meeting
+
+Week 5: 2/8/16 - 2/12/16
+- Meeting with Dr. Vidal
+- continued work on removing accounts and forms.
+
 Week 4: 2/1/16 - 2/5/16
 - Conducted team meeting.
 - worked on removing students, admins, and forms.
