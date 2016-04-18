@@ -1,23 +1,19 @@
 **Week 29 (04/11 - 04/15)**
 
-* Working on testing with chimp
-* Completed testing of Meteor v1.3 and pushed update
-* Looking into the the new meteor testing suite provided from the 1.3 update
-* Created two bug issues for RouteGen
+This week we looked into the new meteor 1.3 testing suite. Also some issues came up with RouteGen that'll be resolved soon. The switch to version 1.3 went well and we pushed the update.
 
 **Week 28 (04/04 - 04/08)**
 
-* Testing to see if Meteor v1.3 works with our app or if it breaks it
-* Started looking at team RouteGen's site for QA milestone
+Worried that the new meteor update will break the app so we are taking a full overload slowly
 
 **Week 27 (03/28 - 04/01)**
 
-* No meeting with Dr. Vidal this week
-* Redesigned the look of the checkbox interface
+No meeting with Dr. Vidal this week and we redesigned the look of the checkbox interface
 
 **Week 26 (03/21 - 03/25)**
 
-
+This week we conducted team meeting but I couldn't attend for reasons regarding another group meet up for another class.
+The other members mentioned fixing local issues and started working on time stamp for forms.
 
 **Week 25 (03/14 - 03/18)**
 
