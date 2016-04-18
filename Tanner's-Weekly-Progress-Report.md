@@ -1,4 +1,25 @@
-**Week 24 (03/14 - 03/18)**
+**Week 29 (04/11 - 04/15)**
+
+* Working on testing with chimp
+* Completed testing of Meteor v1.3 and pushed update
+* Looking into the the new meteor testing suite provided from the 1.3 update
+* Created two bug issues for RouteGen
+
+**Week 28 (04/04 - 04/08)**
+
+* Testing to see if Meteor v1.3 works with our app or if it breaks it
+* Started looking at team RouteGen's site for QA milestone
+
+**Week 27 (03/28 - 04/01)**
+
+* No meeting with Dr. Vidal this week
+* Redesigned the look of the checkbox interface
+
+**Week 26 (03/21 - 03/25)**
+
+
+
+**Week 25 (03/14 - 03/18)**
 
 Had meeting with Dr. Vidal. We have minor things left to work on for the final release. Need to clean up site and make it pretty.
 
