@@ -1,3 +1,8 @@
+Week 14: 4/11/16 - 4/15/16
+- No meeting with Dr. Vidal
+- Got display of students names who have not finished form to display on admins view of form info page.
+- started work on trying to get check boxes in the form table.
+
 Week 13: 4/4/16 - 4/8/16
 - conducted team meeting
 - started looking into displaying students how have not checked the form
