@@ -1,8 +1,26 @@
+***Week 31: 04/25/16 - 04/29/16***
 
+-Nothing
+
+_______________________________________
+
+***Week 30: 04/18/16 - 04/22/16***
+
+-Fixed the bugs that were found in our app
+
+_______________________________________
+
+***Week 29: 04/11/16 - 04/15/16***
+
+-Found bugs for routeGen
+
+_______________________________________
 ***Week 28: 04/04/16 - 04/08/16***
 
 -Gave up on the tabbed interface, passed the task along
+
 -Polished all code relating to formsTable
+
 -Began looking at routeGen's webapp
 
 _______________________________________
@@ -10,7 +28,9 @@ _______________________________________
 ***Week 27: 03/28/16 - 04/01/16***
 
 -Deleting a student will remove them from the formsTable database
+
 -Deleting a form will remove that forms column from the formsTable database
+
 -Checking and unchecking a form on both user and admin side will reflect those changes in the formsTable database.
 
 _______________________________________
