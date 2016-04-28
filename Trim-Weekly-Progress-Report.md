@@ -1,3 +1,6 @@
+Week 15: 4/18/16 - 4/22/16
+- contacted our client and talked to him about the app.
+
 Week 14: 4/11/16 - 4/15/16
 - No meeting with Dr. Vidal
 - Got display of students names who have not finished form to display on admins view of form info page.
