@@ -1,5 +1,21 @@
+**_# Week 16 (April 24-28):_**
+* completed multiple modules of unit/integration testing
+* set up parameters for chai-http
+
+
+**_# Week 15 (April 18-21):_**
+* installed and figured various parts of unit testing
+* set up parameters for mocha and chai
+
+
+**_# Week 14 (April 11-15):_**
+*
+
+
 **_# Week 13 (April 4-8):_**
-* formatted dates for admin and student side
+* formatted parts of admin side
+* formatted parts of student side
+
 
 **_# Week 12 (March 28-April 1):_**
 * fixed header to better formatting and make collapsible
