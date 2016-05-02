@@ -1,3 +1,9 @@
+### Week 32: 05/02/16 - 05/06/16
+* Team meeting to go over presentation 
+
+### Week 31: 04/25/16 - 04/29/16
+* Fixed some last minute things in app
+
 ### Week 30: 04/18/16 - 04/22/16
 * Team meeting
 * Discussed presentation for finals
