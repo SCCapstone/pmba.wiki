@@ -1,3 +1,11 @@
+**Week 31 (04/24 - 04/28)**
+
+Finished the intro slides for demo day and currently ready for May 3rd.
+
+**Week 30 (04/18 - 04/21)**
+
+This week the group handled some of the final issues. Unit testing was worked on as well. I created the walkthrough video.
+
 **Week 29 (04/11 - 04/15)**
 
 This week we looked into the new meteor 1.3 testing suite. Also some issues came up with RouteGen that'll be resolved soon. The switch to version 1.3 went well and we pushed the update.
