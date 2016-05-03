@@ -1,15 +1,22 @@
+**_# Week 17 (May 2-6):_**
+* met with team to go over presentation
+* prepared what material to cover as I demo
+
+
 **_# Week 16 (April 24-28):_**
 * completed multiple modules of unit/integration testing
 * set up parameters for chai-http
 
 
 **_# Week 15 (April 18-21):_**
-* installed and figured various parts of unit testing
+* installed and figured various parts of unit testing suite
 * set up parameters for mocha and chai
 
 
 **_# Week 14 (April 11-15):_**
-*
+* no meeting with Vidal 
+* updated to 1.3 Meteor and fixed all issues 
+that rose from the upgrade
 
 
 **_# Week 13 (April 4-8):_**
@@ -18,8 +25,9 @@
 
 
 **_# Week 12 (March 28-April 1):_**
+* no meeting with Vidal
 * fixed header to better formatting and make collapsible
-* added more fields for updateAdminInfo
+* added more features for updateAdminInfo
 
 
 **_# Week 11 (March 21-25):_**
