@@ -1,3 +1,12 @@
+Week 17: 5/2/16 - 5/6/16
+- finals week.
+- meet to to go over presentation
+- setting up meeting with client to hand over product.
+
+Week 16: 4/25/16 - 4/29/16
+- finals week.
+- could not get the check boxes in side form table to work.
+
 Week 15: 4/18/16 - 4/22/16
 - contacted our client and talked to him about the app.
 
