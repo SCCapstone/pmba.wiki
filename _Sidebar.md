@@ -4,8 +4,6 @@
 
 ### Weekly Logs
 ***
-[Jeff Weekly Progress Report](https://github.com/SCCapstone/pmba/wiki/Jeff-Weekly-Progress-Report)
-
 [Kyle Weekly Progress Report](https://github.com/SCCapstone/pmba/wiki/Kyle-Weekly-Progress-Report)
 
 [Tanner's Weekly Progress Report](https://github.com/SCCapstone/pmba/wiki/Tanner's-Weekly-Progress-Report)
@@ -34,10 +32,5 @@
 [Requirements](https://github.com/SCCapstone/pmba/wiki/Requirements)
 
 [Architecture](https://github.com/SCCapstone/pmba/wiki/PMBA-Architecture)
-
-## Presentations
-***
-[Demo Presentation](https://github.com/SCCapstone/pmba/wiki/PMBA-Demo-Presentation)
-
 
 
