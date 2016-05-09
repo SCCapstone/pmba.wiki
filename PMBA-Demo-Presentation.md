@@ -1,2 +1,0 @@
-* [Link to Presentation](https://drive.google.com/file/d/0B-5mJC9vbD22ajUyRjV4NWlMYlE/view?usp=sharing)
-* [Link to Updated Presentation for Demo Day](https://drive.google.com/file/d/0B-5mJC9vbD22WUtSNFlmM3ZYdHc/view?usp=sharing)
